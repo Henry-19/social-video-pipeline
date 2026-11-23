@@ -1,6 +1,16 @@
 # Social Video Creator Pipeline: YouTube & TikTok Monetization Suite
 
+[![GitHub Stars](https://img.shields.io/github/stars/Henry-19/social-video-pipeline?style=for-the-badge&logo=github)](https://github.com/Henry-19/social-video-pipeline)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-0a0a0a.svg?style=for-the-badge)](https://skills.sh)
+
 An end-to-end suite of production-grade micro-skills forged using the `meta-skill-synthesizer` and `find-skills` methodologies. Designed for automated or agent-assisted content creation, from initial niche market research to post-production rendering and multi-stream monetization.
+
+## ⚡ Quick Install
+
+```bash
+npx skills add Henry-19/social-video-pipeline -g
+```
 
 ---
 
