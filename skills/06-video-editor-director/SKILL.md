@@ -75,6 +75,13 @@ For each scene from `03-viral-scriptwriter` and `04-visual-prompt-director`, for
 - **Audio Codec:** AAC-LC, Stereo, 320 kbps, 48 kHz
 - **Color Space:** Rec.709 / sRGB
 
+### 4.1 Programmatic Execution Toolchain & Editorial Guardrail
+When executing edits programmatically (rather than manual NLE assembly), select the deterministic tool matching the pipeline stage:
+- **Long-Form Highlight Clipping:** `zhouxiaoka/autoclip` (local-first CLI/MCP highlight extractor for repurposing podcasts/lectures into 9:16 vertical clips with subtitles).
+- **Programmatic Motion Graphics & Kinetic Subtitles:** `remotion-dev/remotion` (React-based deterministic video composition for repeatable lower-thirds, kinetic captions, data callouts, and branded intros).
+- **Deterministic Cuts, Audio Ducking & Master Export:** `FFmpeg` (frame-accurate trims, loudnorm/sidechain ducking, 1080x1920 scaling, H.264 Rec.709 encoding).
+- **Editorial Taste Guardrail:** Automated scripts and GitHub repos execute cuts and motion—they do **not** replace human editorial judgment. Never feed an arbitrary reference video expecting one-click style replication; always verify hook timing (0–3s), visual rhythm, and subtitle readability before publishing.
+
 ---
 
 ## 5. Exit Criteria & Handoff
